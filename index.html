@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History Timeline Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="badge">Vibe Coding Final Project</p>
+      <h1>History Timeline Explorer</h1>
+      <p class="subtitle">세계사의 주요 사건을 시대별로 탐색하고, 키워드로 검색하는 간단한 역사 연표 웹앱</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>연표 검색</h2>
+      <div class="controls">
+        <input id="searchInput" type="text" placeholder="예: 몽골, 프랑스, 산업혁명" />
+        <select id="eraFilter">
+          <option value="all">전체 시대</option>
+          <option value="ancient">고대</option>
+          <option value="medieval">중세</option>
+          <option value="modern">근대</option>
+          <option value="contemporary">현대</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline"></section>
+  </main>
+
+  <footer>
+    <p>제작: 김지안 · GitHub Pages 제출용 웹앱</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

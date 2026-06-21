@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f6f2ea;
+  color: #222;
+}
+.hero {
+  padding: 70px 24px;
+  background: linear-gradient(135deg, #30261f, #765a3d);
+  color: white;
+  text-align: center;
+}
+.badge {
+  display: inline-block;
+  padding: 7px 13px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 999px;
+  font-size: 14px;
+}
+h1 { margin: 18px 0 10px; font-size: clamp(36px, 6vw, 64px); }
+.subtitle { max-width: 720px; margin: 0 auto; line-height: 1.7; color: #f2e9dc; }
+.container { max-width: 980px; margin: -35px auto 60px; padding: 0 20px; }
+.panel {
+  background: white;
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+.panel h2 { margin-top: 0; }
+.controls { display: grid; grid-template-columns: 1fr 180px; gap: 12px; }
+input, select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d8cbbc;
+  border-radius: 14px;
+  font-size: 16px;
+}
+.timeline { margin-top: 34px; position: relative; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 22px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #c7a77b;
+}
+.card {
+  position: relative;
+  margin: 0 0 22px 58px;
+  padding: 22px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0,0,0,.08);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.12); }
+.card::before {
+  content: "";
+  position: absolute;
+  left: -45px;
+  top: 24px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #765a3d;
+  border: 4px solid #f6f2ea;
+}
+.year { font-weight: 800; color: #765a3d; font-size: 20px; }
+.card h3 { margin: 8px 0; font-size: 24px; }
+.card p { line-height: 1.7; margin-bottom: 12px; }
+.tag { display: inline-block; padding: 6px 10px; border-radius: 999px; background: #efe2d0; color: #5c412d; font-size: 13px; }
+.empty {
+  margin-top: 30px;
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border-radius: 18px;
+}
+footer { text-align: center; padding: 35px; color: #6d6258; }
+@media (max-width: 700px) {
+  .controls { grid-template-columns: 1fr; }
+  .timeline::before { left: 12px; }
+  .card { margin-left: 42px; }
+  .card::before { left: -39px; }
+}
